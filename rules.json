@@ -1,0 +1,16 @@
+[
+  {
+    "id": "capacity-warning",
+    "host": "atlas",
+    "type": "utilization_pct",
+    "threshold_pct": 80,
+    "hysteresis_pct": 5
+  },
+  {
+    "id": "growth-watch",
+    "host": "atlas",
+    "type": "daily_growth_gb",
+    "min_delta_gb": 10,
+    "streak_days": 1
+  }
+]

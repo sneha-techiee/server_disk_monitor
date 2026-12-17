@@ -1,0 +1,5 @@
+date,host,used_gb,total_gb,inode_pct
+2035-06-03,atlas,88,100,92
+2035-06-01,atlas,60,100,65
+2035-06-02,atlas,75,100,80
+2035-06-01,lyra,120,200,45
